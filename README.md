@@ -80,9 +80,3 @@ Response (Success):
 SELECT * FROM users;
 ```
 
-## 🎥 Video Recording Checklist
-
-- [ ] PostgreSQL terminal showing table
-- [ ] React form submission
-- [ ] API terminal logs
-- [ ] SQL query showing inserted data
